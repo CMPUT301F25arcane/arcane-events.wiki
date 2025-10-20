@@ -1,13 +1,3 @@
-# Event Lottery System Application Wiki
-
-Welcome to the **Event Lottery System Application** wiki!  
-This project is developed as part of **CMPUT 301 - Software Engineering**.  
-Our goal is to design and implement a mobile app that allows users to **sign up for high-demand community events through a fair lottery-based system**.
-
-See the **Kanban board** linked below for current development progress.
-
----
-
 ## Project Description
 
 The **Event Lottery App** helps community centres host popular events fairly.  
@@ -34,7 +24,7 @@ Organizers can post events, monitor participation, and manage selected attendees
 | Mihir Mukhi | mmukhi | mihir1708 |
 | Tanush Das | tanushra | Tanushdas22 |
 | Avreet Kaurha | kaurha | avreet-14 |
-| Aditya Anoop Nair | anoopnai | - |
+| Aditya Anoop Nair | anoopnai | AdityaAnoop3 |
 | Pranav Shanker | shanker | Blackruffians |
 
 ---
@@ -71,9 +61,9 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 ---
 
-## 🏁 Project Status
+## Project Status
 
-In Progress – Part 1 (Initial Prototype and Backlog)  
+In Progress – Part 2 (Initial Prototype and Backlog)  
 Next Milestone – Project Part 2 -- Preparation
 Refine requirements
 Apply object-oriented analysis and design
