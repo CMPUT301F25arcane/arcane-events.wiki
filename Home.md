@@ -4,7 +4,7 @@ Welcome to the **Event Lottery System Application** wiki!
 This project is developed as part of **CMPUT 301 - Software Engineering**.  
 Our goal is to design and implement a mobile app that allows users to **sign up for high-demand community events through a fair lottery-based system**.
 
-See the **Kanban board** or **Product Backlog** linked below for current development progress.
+See the **Kanban board** linked below for current development progress.
 
 ---
 
@@ -39,7 +39,7 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 ## 📅 Meetings Minutes
 
-- [Meeting 1](./Meeting-Minutes-1)
+- [Meeting 1]()
 
 ---
 
@@ -47,22 +47,21 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 ### **Part 1**
 - [team.txt](./team.txt)  
-- [Initial Proposal](./Project-Problem-Description)
+- [Project Proposal](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
 ### **Part 2**
-- [Product Backlog](./Part-2-Product-Backlog)
-- [Kanban Board](https://github.com/[your-repo]/projects)
-- [UI Mockup](https://www.figma.com/design/9jyoApaD4DA3u4QeA2norY/CMPUT301arcane?node-id=27-2960&t=YRuH7NFySYGtrTzB-0)
-- [CRC Cards](./Part-2-CRC-Cards)
+- [Product Backlog](https://github.com/orgs/CMPUT301F25arcane/projects/1)
+- [UI Mockup]()
+- [CRC Cards]()
 
 ---
 
 ## 🧾 Links
 
 - 📄 [Product Backlog](https://github.com/CMPUT301F25arcane/arcane-events/projects?query=is%3Aopen)
-- 💬 [Organisation Page](https://github.com/CMPUT301F25arcane)
+- 👥 [Organisation Page](https://github.com/CMPUT301F25arcane)
 - 🧮 [Meeting Notes]
-- 🧱 [UI Design](https://www.figma.com/design/9jyoApaD4DA3u4QeA2norY/CMPUT301arcane?node-id=27-2960&t=YRuH7NFySYGtrTzB-0)
+- 🧱 [UI Design]()
 
 ---
 
@@ -86,5 +85,3 @@ Apply object-oriented analysis and design
 Prototype a user interface.
 
 ---
-
-© 2025 Event Lottery System App Team
