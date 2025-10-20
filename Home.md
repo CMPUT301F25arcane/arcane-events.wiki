@@ -1,4 +1,4 @@
-# 🏆 Event Lottery System Application Wiki
+# Event Lottery System Application Wiki
 
 Welcome to the **Event Lottery System Application** wiki!  
 This project is developed as part of **CMPUT 301 - Software Engineering**.  
@@ -8,24 +8,24 @@ See the **Kanban board** linked below for current development progress.
 
 ---
 
-## 📘 Project Description
+## Project Description
 
 The **Event Lottery App** helps community centres host popular events fairly.  
 Instead of first-come-first-served registration, participants can **join a waiting list** and be **randomly selected** once registration closes.  
 Organizers can post events, monitor participation, and manage selected attendees — while administrators oversee system integrity.
 
 ### Core Features
-- 🎟️ **Lottery-based event registration**
-- 📱 **QR code scanning for event details**
-- 💬 **Notifications for selection results**
-- 🧑‍🤝‍🧑 **Multi-role system:** Entrant, Organizer, Administrator
-- ☁️ **Firebase integration** for data persistence
-- 📍 **Optional geolocation verification**
-- 🖼️ **Event image upload**
+- **Lottery-based event registration**
+- **QR code scanning for event details**
+- **Notifications for selection results**
+- **Multi-role system:** Entrant, Organizer, Administrator
+- **Firebase integration** for data persistence
+- **Optional geolocation verification**
+- **Event image upload**
 
 ---
 
-## 👥 Members
+## Members
 
 | **Name** | **CCID** | **GitHub Username** |
 |-----------|-----------|--------------------|
@@ -39,13 +39,13 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 ---
 
-## 📅 Meetings Minutes
+## Meetings Minutes
 
 - [Meeting 1]()
 
 ---
 
-## 🧩 Project Milestones
+## Project Milestones
 
 ### **Part 1**
 - [team.txt](./team.txt)  
@@ -58,16 +58,16 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 ---
 
-## 🧾 Links
+## Links
 
-- 📄 [Product Backlog](https://github.com/CMPUT301F25arcane/arcane-events/projects?query=is%3Aopen)
-- 👥 [Organisation Page](https://github.com/CMPUT301F25arcane)
-- 🧮 [Meeting Notes]
-- 🧱 [UI Design]()
+- [Product Backlog](https://github.com/CMPUT301F25arcane/arcane-events/projects?query=is%3Aopen)
+- [Organisation Page](https://github.com/CMPUT301F25arcane)
+- [Meeting Notes]
+- [UI Design]()
 
 ---
 
-## ⚙️ Tools & Technologies
+## Tools & Technologies
 
 - **Android Studio (Java)** – UI & app logic  
 - **Firebase** – backend database & authentication  
@@ -80,8 +80,8 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 ## 🏁 Project Status
 
-✅ In Progress – Part 1 (Initial Prototype and Backlog)  
-🗓️ Next Milestone – Project Part 2 -- Preparation
+In Progress – Part 1 (Initial Prototype and Backlog)  
+Next Milestone – Project Part 2 -- Preparation
 Refine requirements
 Apply object-oriented analysis and design
 Prototype a user interface.
