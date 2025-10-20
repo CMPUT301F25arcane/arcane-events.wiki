@@ -39,12 +39,6 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 ---
 
-## Meetings Minutes
-
-- [Meeting 1]()
-
----
-
 ## Project Milestones
 
 ### **Part 1**
@@ -62,7 +56,6 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 - [Product Backlog](https://github.com/CMPUT301F25arcane/arcane-events/projects?query=is%3Aopen)
 - [Organisation Page](https://github.com/CMPUT301F25arcane)
-- [Meeting Notes]
 - [UI Design]()
 
 ---
