@@ -29,7 +29,7 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 | **Name** | **CCID** | **GitHub Username** |
 |-----------|-----------|--------------------|
-| [Your Name 1] | [ccid1] | [githubuser1] |
+| [Devansh Artwani] | [artwani] | [Devansh8321] |
 | [Your Name 2] | [ccid2] | [githubuser2] |
 | [Your Name 3] | [ccid3] | [githubuser3] |
 | [Your Name 4] | [ccid4] | [githubuser4] |
@@ -37,15 +37,9 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 ---
 
-## 📅 Meetings
+## 📅 Meetings Minutes
 
 - [Meeting 1](./Meeting-Minutes-1)
-- [Meeting 2](./Meeting-Minutes-2)
-- [Meeting 3](./Meeting-Minutes-3)
-- [Meeting 4](./Meeting-Minutes-4)
-- [Meeting 5](./Meeting-Minutes-5)
-- [Meeting 6](./Meeting-Minutes-6)
-- [Meeting 7](./Meeting-Minutes-7)
 
 ---
 
@@ -58,43 +52,17 @@ Organizers can post events, monitor participation, and manage selected attendees
 ### **Part 2**
 - [Product Backlog](./Part-2-Product-Backlog)
 - [Kanban Board](https://github.com/[your-repo]/projects)
-- [Storyboard](./Part-2-Storyboard)
+- [UI Mockup](https://www.figma.com/design/9jyoApaD4DA3u4QeA2norY/CMPUT301arcane?node-id=27-2960&t=YRuH7NFySYGtrTzB-0)
 - [CRC Cards](./Part-2-CRC-Cards)
-
-### **Part 3**
-- [Product Backlog](./Part-3-Product-Backlog)
-- [Addressing Feedback](./Part-3-Feedback)
-- [Storyboard](./Part-3-Storyboard)
-- [Scrum Sprint Planning & Reviews](./Part-3-Sprint-Planning)
-- [UML Diagram](./Part-3-UML)
-
-### **Part 4**
-- [Final Product Backlog](./Part-4-Product-Backlog)
-- [Addressing Feedback](./Part-4-Feedback)
-- [Storyboard](./Part-4-Storyboard)
-- [Scrum Sprint Planning & Reviews](./Part-4-Sprint-Planning)
-- [UML Diagram](./Part-4-UML)
-
----
-
-## 🧠 Supporting Documents
-
-- [User Stories (Entrant / Organizer / Admin)](./User-Stories)
-- [System Overview](./System-Architecture)
-- [Firebase Integration Plan](./Firebase-Setup)
-- [UI Mockups](./UI-Designs)
-- [Testing & QA Plan](./Testing-Plan)
-- [Accessibility Guidelines](./Accessibility)
 
 ---
 
 ## 🧾 Links
 
-- 📋 [Kanban Board](https://github.com/[your-org]/[your-repo]/projects)
-- 📄 [Product Backlog](./Product-Backlog)
-- 💬 [Discussion Forum](https://github.com/[your-org]/[your-repo]/discussions)
-- 🧮 [Meeting Notes](./Meetings)
-- 🧱 [UML Diagram](./UML)
+- 📄 [Product Backlog](https://github.com/CMPUT301F25arcane/arcane-events/projects?query=is%3Aopen)
+- 💬 [Organisation Page](https://github.com/CMPUT301F25arcane)
+- 🧮 [Meeting Notes]
+- 🧱 [UI Design](https://www.figma.com/design/9jyoApaD4DA3u4QeA2norY/CMPUT301arcane?node-id=27-2960&t=YRuH7NFySYGtrTzB-0)
 
 ---
 
@@ -102,17 +70,20 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 - **Android Studio (Java)** – UI & app logic  
 - **Firebase** – backend database & authentication  
-- **Google Maps API** – geolocation verification  
-- **ZXing / ML Kit** – QR code scanning  
+- **Unknown** – geolocation verification  
+- **Unknown** – QR code scanning  
 - **GitHub Projects** – project management  
-- **Figma / Miro** – UI wireframes & storyboards  
+- **Figma** – UI wireframes & storyboards  
 
 ---
 
 ## 🏁 Project Status
 
-✅ In Progress – Part 2 (Initial Prototype and Backlog)  
-🗓️ Next Milestone – Midterm Checkpoint Presentation  
+✅ In Progress – Part 1 (Initial Prototype and Backlog)  
+🗓️ Next Milestone – Project Part 2 -- Preparation
+Refine requirements
+Apply object-oriented analysis and design
+Prototype a user interface.
 
 ---
 
