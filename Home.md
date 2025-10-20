@@ -29,11 +29,13 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 | **Name** | **CCID** | **GitHub Username** |
 |-----------|-----------|--------------------|
-| [Devansh Artwani] | [artwani] | [Devansh8321] |
-| [Your Name 2] | [ccid2] | [githubuser2] |
-| [Your Name 3] | [ccid3] | [githubuser3] |
-| [Your Name 4] | [ccid4] | [githubuser4] |
-| [Your Name 5] | [ccid5] | [githubuser5] |
+| Devansh Artwani | artwani | Devansh8321 |
+| Jai Ohri | ohri1 | jaiohri |
+| Mihir Mukhi | mmukhi | mihir1708 |
+| Tanush Das | tanushra | Tanushdas22 |
+| Avreet Kaurha | kaurha | avreet-14 |
+| Aditya Anoop Nair | anoopnai | - |
+| Pranav Shanker | shanker | Blackruffians |
 
 ---
 
