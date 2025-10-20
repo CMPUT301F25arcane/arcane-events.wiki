@@ -48,7 +48,7 @@ Organizers can post events, monitor participation, and manage selected attendees
 ## Project Milestones
 
 ### **Part 1**
-- [team.txt](./team.txt)  
+- [team.txt](https://github.com/CMPUT301F25arcane/arcane-events/blob/main/doc/team.txt)  
 - [Project Proposal](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
 ### **Part 2**
