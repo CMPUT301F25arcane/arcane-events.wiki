@@ -46,7 +46,6 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 - [Product Backlog](https://github.com/CMPUT301F25arcane/arcane-events/projects?query=is%3Aopen)
 - [Organisation Page](https://github.com/CMPUT301F25arcane)
-- [UI Design](https://www.figma.com/design/9jyoApaD4DA3u4QeA2norY/CMPUT301arcane?node-id=0-1&t=RgpzXT21QKYWE3X6-1)
 
 ---
 
