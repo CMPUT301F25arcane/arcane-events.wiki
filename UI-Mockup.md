@@ -1,11 +1,11 @@
 # StoryBoard: Base Screens
-<img width="5206" height="2217" alt="Base Screens" src="https://github.com/user-attachments/assets/cea1c869-e8d7-4cc5-b7ca-795deab60160" />
+<img width="559" height="258" alt="image" src="https://github.com/user-attachments/assets/be86d1a9-e6a9-4933-9237-76d15b158d21" />
 
 # StoryBoard: User 
-<img width="8810" height="4941" alt="Users" src="https://github.com/user-attachments/assets/615e5d57-ba45-4721-9b31-2a04cd8198b6" />
+<img width="940" height="544" alt="image" src="https://github.com/user-attachments/assets/49e2e3e4-6e36-43c3-af27-cdd454b2f3ab" />
 
 # StoryBoard: Organizor
-<img width="9672" height="7151" alt="Organiser" src="https://github.com/user-attachments/assets/e6100897-7cea-49bc-a5ed-ed775a06f5e0" />
+<img width="1021" height="781" alt="image" src="https://github.com/user-attachments/assets/4ae0c3f3-3f18-45a0-8d4b-6e101cfdfb1c" />
 
-#StoryBoard: Admin
-<img width="5860" height="3229" alt="Admin" src="https://github.com/user-attachments/assets/131c855e-0b37-4008-b8de-f6ff4a7b2e99" />
+# StoryBoard: Admin
+<img width="621" height="367" alt="image" src="https://github.com/user-attachments/assets/69278ccc-7b24-4414-a381-722ac1e5108d" />
