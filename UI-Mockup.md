@@ -14,6 +14,6 @@
 [Organiser.pdf](https://github.com/user-attachments/files/23032869/Organiser.pdf)
 
 # StoryBoard: Admin
-<img width="621" height="367" alt="image" src="https://github.com/user-attachments/assets/69278ccc-7b24-4414-a381-722ac1e5108d" />
+<img width="10000" height="5511" alt="Admin (2)" src="https://github.com/user-attachments/assets/0ec8832e-7a7c-4992-8d4d-d99d3a2ecc4f" />
 
 [Admin.pdf](https://github.com/user-attachments/files/23032872/Admin.pdf)
