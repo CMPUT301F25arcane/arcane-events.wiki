@@ -1,5 +1,5 @@
 # StoryBoard: Base Screens
-![Uploading Base Screens (1).png…]()
+<img alt="Base Screens (1)" src="https://github.com/user-attachments/assets/7b6b56ea-5fe0-4821-b69a-baa5506891fa" />
 
 [Base Screens.pdf](https://github.com/user-attachments/files/23032865/Base.Screens.pdf)
 
