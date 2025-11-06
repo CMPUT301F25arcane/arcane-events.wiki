@@ -3,8 +3,9 @@
 
 [Base Screens.pdf](https://github.com/user-attachments/files/23032865/Base.Screens.pdf)
 
-# StoryBoard: User 
-<img width="940" height="544" alt="image" src="https://github.com/user-attachments/assets/49e2e3e4-6e36-43c3-af27-cdd454b2f3ab" />
+# StoryBoard: User
+<img alt="Users (1)" src="https://github.com/user-attachments/assets/13d9e137-4d76-413e-b135-ac374b14a410" />
+
 
 [Users.pdf](https://github.com/user-attachments/files/23032867/Users.pdf)
 
