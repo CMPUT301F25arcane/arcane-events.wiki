@@ -10,7 +10,8 @@
 [Users.pdf](https://github.com/user-attachments/files/23032867/Users.pdf)
 
 # StoryBoard: Organizor
-<img width="1021" height="781" alt="image" src="https://github.com/user-attachments/assets/4ae0c3f3-3f18-45a0-8d4b-6e101cfdfb1c" />
+<img alt="Organiser (1)" src="https://github.com/user-attachments/assets/8f96194e-d386-4856-9a25-fcad400c0724" />
+
 
 [Organiser.pdf](https://github.com/user-attachments/files/23032869/Organiser.pdf)
 
