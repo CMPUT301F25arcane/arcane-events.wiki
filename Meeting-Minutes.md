@@ -57,7 +57,7 @@
 ### Discussion Points
 - Completed remaining UI pages and validated navigation flow.  
 - Implemented:
-  - Lottery-based registration system  
+  - Lottery system  
   - Notifications for selection results  
   - Invitation acceptance and rejection  
   - Waitlist join/leave functionality  
