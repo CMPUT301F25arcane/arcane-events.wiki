@@ -1,2 +1,3 @@
 # UML:
-![diagram](https://github.com/user-attachments/assets/92d8adee-0857-47ff-a45d-6da9a42db144)
+
+![diagram](https://github.com/user-attachments/assets/451d519f-a8fd-457a-995a-199853e9b4cc)
