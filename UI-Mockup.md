@@ -4,12 +4,13 @@
 [Base Screens.pdf](https://github.com/user-attachments/files/23032865/Base.Screens.pdf)
 
 # StoryBoard: User
-<img alt="Users (1)" src="https://github.com/user-attachments/assets/13d9e137-4d76-413e-b135-ac374b14a410" />
+![Users (1)](https://github.com/user-attachments/assets/13028990-bf9e-4bd9-9e2e-4ea1f90051ec)
+
 
 
 [Users.pdf](https://github.com/user-attachments/files/23032867/Users.pdf)
 
-# StoryBoard: Organizor
+# StoryBoard: Organiser
 <img alt="Organiser (1)" src="https://github.com/user-attachments/assets/8f96194e-d386-4856-9a25-fcad400c0724" />
 
 
