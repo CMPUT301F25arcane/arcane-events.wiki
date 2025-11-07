@@ -76,10 +76,7 @@ Organizers can post events, monitor participation, and manage selected attendees
 
 ## Project Status
 
-In Progress – Part 2 (Initial Prototype and Backlog)  
-Next Milestone – Project Part 2 -- Preparation
-Refine requirements
-Apply object-oriented analysis and design
-Prototype a user interface.
+In Progress – Part 3 (Initial Prototype and Backlog)  
+Next Milestone – Project Part 4
 
 ---
