@@ -41,6 +41,18 @@ Organizers can post events, monitor participation, and manage selected attendees
 - [UI Mockup - PDFs zipped](https://github.com/CMPUT301F25arcane/arcane-events/blob/main/Figma%20pdfs.zip)
 - [CRC Cards](https://github.com/CMPUT301F25arcane/arcane-events/wiki/CRC-Cards)
 
+### **Part 3**
+
+- [Product Backlog](https://github.com/orgs/CMPUT301F25arcane/projects/1)
+- Addressed feedback:
+  - Fixed Admin storyboard
+  - Fixed CRC Cards
+- [UI Mockup](https://github.com/CMPUT301F25arcane/arcane-events/wiki/UI-Mockup)
+- [CRC Cards](https://github.com/CMPUT301F25arcane/arcane-events/wiki/CRC-Cards)
+- [UML Diagram](https://github.com/CMPUT301F25arcane/arcane-events/wiki/UML)
+- [Meeting Minutes](https://github.com/CMPUT301F25arcane/arcane-events/wiki/Meeting-Minutes)
+
+
 ---
 
 ## Links
