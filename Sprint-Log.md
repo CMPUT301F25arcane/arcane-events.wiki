@@ -323,9 +323,92 @@ Implement comprehensive geolocation and map visualization features.
 
 ---
 
+## Sprint 8 — November 30, 2025 (8 Hours)
+
+**Objective**
+
+Complete geolocation feature integration, fix critical bugs, add testing coverage, and finalize documentation.
+
+**Accomplishments**
+
+- **Geolocation Integration:**
+  - Merged geolocation maps feature into main branch (22 commits)
+  - Fixed CSV export and map display functionality
+  - Fixed location tag bug and relocation issues
+  - Fixed event status bug related to geolocation toggle
+
+- **Bug Fixes:**
+  - Fixed notification bug for entrants
+  - Fixed lottery re-run functionality
+  - Fixed new entry after lottery drawal bug
+  - Fixed event status bug (multiple iterations)
+
+- **New Features:**
+  - Implemented cancel entrant invitation functionality
+  - Added cancel button to entrant card layout for INVITED status
+  - Added UI registration form improvements
+  - Implemented admin delete user functionality
+
+- **Testing:**
+  - Added notification tests
+  - Added lottery tests for EventService
+  - Added geolocation-based tests
+
+- **Documentation:**
+  - Created Javadocs for remaining classes
+  - Updated UML source file and diagram
+  - Updated CRC source file and image file
+
+**Team Member Contributions**
+
+- **Pranav Shanker (Blackruffians):**
+  - Merged geolocation maps feature into main branch (PR #138)
+  - 22 commits for geolocation feature integration
+  - Merged CRC documentation updates (PR #147)
+
+- **Aditya Anoop Nair (AdityaAnoop3):**
+  - Added notification tests
+  - Added lottery tests for EventService
+  - Added geolocation-based tests
+  - Updated UML source file and diagram file
+  - Updated CRC source file and image file
+  - Reviewed and merged Javadocs PR (#144)
+
+- **Devansh Artwani (Devansh8321):**
+  - Fixed CSV export and show map functionality (PR #139)
+  - Fixed new entry after lottery drawal bug (PR #148)
+
+- **Jai Ohri (jaiohri):**
+  - Implemented delete user functionality for admins
+  - Fixed location tag bug (reverted file)
+  - Added UI registration form improvements (PR #145)
+  - Fixed notification bug (merged PR #146)
+  - Merged multiple PRs and managed code reviews
+
+- **Mihir Mukhi (mihir1708):**
+  - Implemented admin delete user functionality (PR #140)
+  - Fixed event status bug (multiple iterations)
+  - Merged cancel entrant PR (#150)
+
+- **Tanush Das (Tanushdas22):**
+  - Implemented auto rerun lottery when winner declines
+  - Fixed location tag bug (merged with main)
+  - Fixed notification bug for entrants
+  - Fixed lottery re-run functionality (PR #149)
+  - Implemented cancel entrant invitation functionality:
+    - Added cancel button to entrant card layout for INVITED status
+    - Updated EntrantAdapter to show/hide cancel button
+    - Added cancel invitation functionality to EntrantsFragment
+    - Added cancelEntrantInvitation method to EventService
+
+- **Avreet Kaurha (avreet-14):**
+  - Created Javadocs for remaining classes (PR #144)
+
+---
+
 ## Summary
 
-Over these three sprints, the team delivered:
+Over these four sprints, the team delivered:
 
 - Complete admin functionality suite
 - QR code generation and scanning
@@ -335,15 +418,7 @@ Over these three sprints, the team delivered:
 - Enhanced event management features
 - Improved testing coverage
 
-**Total estimated effort:** 30 hours across 3 sprints
+**Total estimated effort:** 38 hours across 4 sprints
 
-- QR code generation and scanning
-- Comprehensive notification system
-- Major UI/UX improvements and bug fixes
-- Full geolocation and map visualization system
-- Enhanced event management features
-- Improved testing coverage
-
-**Total estimated effort:** 30 hours across 3 sprints
 
 
