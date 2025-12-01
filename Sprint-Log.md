@@ -65,8 +65,6 @@ Finalize documentation, complete testing, and prepare for submission.
 - Completed **comprehensive testing** for Project Part 3, ensuring feature stability and overall app reliability.
 
 
-# Sprint Log
-
 ## Sprint 5 — November 19, 2025 (8 Hours)
 
 **Objective**
