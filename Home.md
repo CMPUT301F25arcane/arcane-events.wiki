@@ -62,6 +62,7 @@ Organizers can post events, monitor participation, and manage selected attendees
 - [Sprint Log](https://github.com/CMPUT301F25arcane/arcane-events/wiki/Sprint-Log)
 - [CRC Cards](https://github.com/CMPUT301F25arcane/arcane-events/wiki/CRC-Cards)
 - [UML Diagram](https://github.com/CMPUT301F25arcane/arcane-events/wiki/UML)
+- [UI Mockup](https://github.com/CMPUT301F25arcane/arcane-events/wiki/UI-Mockup)
 
 ---
 
