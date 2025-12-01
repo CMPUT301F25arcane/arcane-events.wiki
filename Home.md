@@ -53,6 +53,9 @@ Organizers can post events, monitor participation, and manage selected attendees
 - [Meeting Minutes](https://github.com/CMPUT301F25arcane/arcane-events/wiki/Meeting-Minutes)
 - [Sprint Log](https://github.com/CMPUT301F25arcane/arcane-events/wiki/Sprint-Log)
 
+### **Part 4**
+- [Sprint Log]
+
 
 ---
 
