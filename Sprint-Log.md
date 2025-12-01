@@ -63,6 +63,7 @@ Finalize documentation, complete testing, and prepare for submission.
   - Figma Mockups  
   - Other project resources  
 - Completed **comprehensive testing** for Project Part 3, ensuring feature stability and overall app reliability.
+---
 
 # Sprint Log 2
 
@@ -104,6 +105,46 @@ Enhance admin functionality, implement QR code scanning, and add core features f
 - **User Management:**
   - Implemented delete profile functionality for entrants
   - Added user login retention feature
+
+**Team Member Contributions**
+
+- **Avreet Kaurha (avreet-14):**
+  - Implemented QR code generation and camera scanning functionality
+  - Added QR code navigation for organizers
+  - Improved scanning accuracy and user experience
+  - Created QR code front-end features
+
+- **Jai Ohri (jaiohri):**
+  - Implemented Browse Events view for admins with custom toolbar
+  - Added Browse Users view with filtering capabilities
+  - Created notification logs view for admins
+  - Added user login retention feature
+  - Managed PR reviews and merges
+
+- **Mihir Mukhi (mihir1708):**
+  - Created gallery fragment adapter and navigation
+  - Added gallery icon toolbar
+  - Fixed gallery back navigation
+  - Implemented admin event deletion with subcollection cleanup
+  - Added admin image deletion feature from gallery
+
+- **Tanush Das (Tanushdas22):**
+  - Implemented search filter for global and my events pages
+  - Implemented delete profile functionality for entrants
+  - Managed PR reviews and merges
+
+- **Devansh Artwani (Devansh8321):**
+  - Built comprehensive notification system infrastructure
+  - Created Notification model class structure
+  - Added notification opt-out field to Users model
+  - Wired notification display in Event Detail Fragment
+  - Implemented organizer notification methods in EventService
+  - Added CSV export functionality for enrolled entrants
+  - Created lottery guidelines dialog
+
+- **Aditya Anoop Nair (AdityaAnoop3):**
+  - Fixed event navigation intent tests
+  - Created QR code testing suite
 
 ---
 
@@ -147,6 +188,58 @@ Complete UI improvements, fix critical bugs, and implement remaining core featur
   - Added notification tests
   - Added lottery tests for EventService
   - Fixed and improved existing test coverage
+
+**Team Member Contributions**
+
+- **Avreet Kaurha (avreet-14):**
+  - Completed edit profile functionality with picture upload
+  - Enhanced profile editing for both users and organizers
+  - Major UI changes and improved navigability
+  - Fixed event end date bug
+  - Minor changes for editing profile
+  - Font size adjustments
+
+- **Jai Ohri (jaiohri):**
+  - Fixed admin views bugs (removed weird checkmark from user cards)
+  - Added filters in all users view
+  - Added notification logs
+  - Implemented user login retention
+  - Added redraw lottery functionality
+  - Managed PR reviews and merges
+
+- **Mihir Mukhi (mihir1708):**
+  - Implemented number of entrants display for event view
+  - Implemented admin event deletion with subcollection cleanup
+  - Added admin image deletion feature
+  - Fixed join waitlist bug
+  - Cleanup user registeredEventIds
+
+- **Tanush Das (Tanushdas22):**
+  - Implemented maxEntrants limit enforcement when users join waiting list
+  - Added "Waitlist Full" button display when waiting list reaches capacity
+  - Added category field to Event model with dropdown in create/edit forms
+  - Show category tags in EventCardAdapter
+  - Implemented auto rerun lottery when winner declines
+  - Completed delete profile functionality
+  - Managed PR reviews and merges
+
+- **Devansh Artwani (Devansh8321):**
+  - Wired notification system
+  - Created lottery guidelines dialog
+  - Completed CSV export functionality
+
+- **Aditya Anoop Nair (AdityaAnoop3):**
+  - Added notification tests
+  - Added lottery tests for EventService
+  - Fixed and improved existing test coverage
+
+- **Pranav Shanker (Blackruffians):**
+  - Fixed EntrantsFragment duplicate heading and status bar spacing issues
+  - Made EditEventFragment toolbar non-scrollable (fixed at top)
+  - Added light blue background tint to organizer action buttons
+  - Improved font sizes and text styling across event detail pages
+  - Enhanced profile and account creation UI consistency
+  - Fixed padding issues in fragments (removed weird space at top)
 
 ---
 
@@ -201,6 +294,33 @@ Implement comprehensive geolocation and map visualization features.
   - Address autocomplete integration
   - Legacy event compatibility
 
+**Team Member Contributions**
+
+- **Pranav Shanker (Blackruffians):**
+  - Added location permissions to AndroidManifest
+  - Integrated Google Maps SDK, Location Services, and Places SDK
+  - Added joinLocation field to WaitingListEntry model
+  - Added locationTrackingEnabled preference to Users model
+  - Created LocationPermissionHelper utility class
+  - Created LocationService utility class for device location retrieval
+  - Implemented auto-capture location on login
+  - Created SessionLocationManager for session-based location storage
+  - Updated EventService to use session location when users join waitlist
+  - Implemented location clearing on logout
+  - Added address autocomplete feature using Google Places SDK
+  - Enabled/disabled geolocation toggle in event creation
+  - Fixed legacy event handling (show "Unknown" location for events without location data)
+  - Created EntrantsMapFragment with interactive Google Maps
+  - Added map navigation from EntrantsFragment
+  - Implemented map marker display logic (blue markers for entrants, red for event)
+  - Added embedded map view to event detail page
+  - Added location chip/tag to event cards
+  - Completed maps rendering with proper bounds and padding
+  - Created comprehensive geolocation implementation progress documentation
+  - Added API key setup instructions
+  - Created debugging and setup guide
+  - Documented requirements changes
+
 ---
 
 ## Summary
@@ -208,6 +328,15 @@ Implement comprehensive geolocation and map visualization features.
 Over these three sprints, the team delivered:
 
 - Complete admin functionality suite
+- QR code generation and scanning
+- Comprehensive notification system
+- Major UI/UX improvements and bug fixes
+- Full geolocation and map visualization system
+- Enhanced event management features
+- Improved testing coverage
+
+**Total estimated effort:** 30 hours across 3 sprints
+
 - QR code generation and scanning
 - Comprehensive notification system
 - Major UI/UX improvements and bug fixes
