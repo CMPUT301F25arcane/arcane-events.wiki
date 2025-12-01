@@ -54,6 +54,7 @@ Organizers can post events, monitor participation, and manage selected attendees
 - [Sprint Log](https://github.com/CMPUT301F25arcane/arcane-events/wiki/Sprint-Log)
 
 ### **Part 4**
+- [Product Backlog](https://github.com/orgs/CMPUT301F25arcane/projects/1)
 - Addressed feedback
   - All user stories and missing features done and implemented.
   - updated the UML and UI mockups and storyboards.
