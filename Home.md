@@ -57,7 +57,7 @@ Organizers can post events, monitor participation, and manage selected attendees
 - [Product Backlog](https://github.com/orgs/CMPUT301F25arcane/projects/1)
 - Addressed feedback
   - All user stories and missing features done and implemented.
-  - updated the UML and UI mockups and storyboards.
+  - Updated the UML and UI mockups and storyboards.
   - Added  assignees to the user stories in the project backlog. Project backlog more organized and all completed features are under the done section.
 
 - [Sprint Log](https://github.com/CMPUT301F25arcane/arcane-events/wiki/Sprint-Log)
