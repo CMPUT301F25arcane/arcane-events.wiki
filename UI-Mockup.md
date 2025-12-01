@@ -11,7 +11,7 @@
 [Users.pdf](https://github.com/user-attachments/files/23032867/Users.pdf)
 
 # StoryBoard: Organiser
-<img alt="Organiser (1)" src="https://github.com/user-attachments/assets/8f96194e-d386-4856-9a25-fcad400c0724" />
+![Organiser](https://github.com/user-attachments/assets/07d07496-06ea-4e19-a642-eabdcc09a0e6)
 
 
 [Organiser.pdf](https://github.com/user-attachments/files/23032869/Organiser.pdf)
